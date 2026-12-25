@@ -30,11 +30,19 @@
   </ul>
 
   <h2 id="privacy">Privacy Policy</h2>
-  <p class="muted">Last updated November 24, 2026</p>
-  <p>BANJMA does not collect, store, transmit or sell any personal data.</p>
+  <!-- DRAFT: do not publish. Set the date below on the day this goes live, clear each UNVERIFIED note, then delete these comments. -->
+  <p class="muted">Last updated [date this page goes live]</p>
+  <p>This section describes what the game does with your data on Mac, and where Apple takes over.</p>
   <ul>
-    <li>Save slots, character outfits and progress are stored only on your Mac, in its Application Support folder.</li>
-    <li>Optional online co-op uses Apple Game Center (GameKit). Apple handles that connection under <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    <!-- UNVERIFIED against the released Mac build. Source only: StorageBridge.swift, index.html save code. -->
+    <li><strong>Saved on your Mac:</strong> save slots, character outfits, coins and progress are saved in the game's Application Support folder. The game has no cloud save feature and does not upload your save file. It also does not exclude saves from backups, so your backup settings may apply.</li>
+    <!-- UNVERIFIED against the released Mac build. Source only: index.html co-op code, GameCenterManager.swift. -->
+    <li><strong>Sent to other players:</strong> online co-op is optional. During a match, the game sends the other players your Game Center player ID, whether you are the host, your character's outfit, position and movement, and actions such as hiding or picking up items. The host's game also sends the match settings and monster positions. Other players can see your Game Center name. The game does not write other players' names or IDs to its save file.</li>
+    <!-- UNVERIFIED against the released Mac build. Source only: AppMain.swift, GameCenterManager.swift. -->
+    <li><strong>Handled by Apple:</strong> the game asks Apple Game Center to check your sign-in when it opens. If you are signed in, the game reads your Game Center name and player ID. Game Center also provides the invitations, matchmaking and connection for co-op. Apple explains how it handles this data in <a href="https://www.apple.com/legal/privacy/data/en/game-center/">Game Center &amp; Privacy</a> and <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+    <!-- UNVERIFIED against the released Mac build. Source only: no developer server address or network call found in the game code. -->
+    <li>The game's code does not send data to a server run by the developer.</li>
+    <!-- UNVERIFIED against the released Mac build. Source only: no ad, analytics or purchase code found. This line is already on the live page. -->
     <li>The game has no ads, no analytics and no in-app purchases.</li>
   </ul>
   <p>Contact: <a href="mailto:scottbhuff@gmail.com">scottbhuff@gmail.com</a></p>
